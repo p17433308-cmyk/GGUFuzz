@@ -1,0 +1,14 @@
+services:
+  workshop:
+    build:
+      context: ..
+      dockerfile: workshop/Dockerfile.workshop
+    container_name: ggufuzz-workshop
+    stdin_open: true
+    tty: true
+    volumes:
+      - workshop-work:/work
+    working_dir: /work
+
+volumes:
+  workshop-work:
