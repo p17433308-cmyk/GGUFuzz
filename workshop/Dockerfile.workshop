@@ -1,6 +1,6 @@
 FROM python:3.11-slim
 
-LABEL maintainer="Dr Sapna V M & Prajwal Chowdary, CISFCR, PES University"
+LABEL maintainer="Dr Sapna V M, Prasad B Honnavalli & Prajwal Chowdary, CISFCR, PES University"
 LABEL description="GGUFuzz Workshop — BSidesSF 2027"
 
 WORKDIR /ggufuzz

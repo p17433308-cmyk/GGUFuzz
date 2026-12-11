@@ -2,7 +2,7 @@
 
 **BSidesSF 2027 | Pier 27, San Francisco**
 
-Instructors: Dr Sapna V M & Prajwal Chowdary
+Instructors: Dr Sapna V M, Prasad B Honnavalli & Prajwal Chowdary
 
 ---
 

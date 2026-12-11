@@ -2,7 +2,7 @@
 
 **BSidesSF 2027 | Pier 27, San Francisco | April 3-4, 2027**
 
-Instructors: Dr Sapna V M & Prajwal Chowdary — CISFCR, PES University, Bangalore
+Instructors: Dr Sapna V M, Prasad B Honnavalli & Prajwal Chowdary — CISFCR, PES University, Bangalore
 
 ---
 
