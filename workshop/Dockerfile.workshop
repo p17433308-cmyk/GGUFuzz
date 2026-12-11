@@ -1,0 +1,34 @@
+FROM python:3.11-slim
+
+LABEL maintainer="Dr Sapna V M & Prajwal Chowdary, CISFCR, PES University"
+LABEL description="GGUFuzz Workshop — BSidesSF 2027"
+
+WORKDIR /ggufuzz
+
+# Copy tool source and install
+COPY setup.py .
+COPY ggufuzz/ ggufuzz/
+COPY tests/ tests/
+RUN pip install --no-cache-dir -e .
+
+# Copy workshop materials
+COPY workshop/ /workshop/
+
+# Copy existing demo outputs and payloads for reference
+COPY demo_output/ demo_output/
+COPY payloads/ payloads/
+
+# Verify installation
+RUN ggufuzz --help && \
+    python3 -c "from ggufuzz.formats import GGUFBuilder; print('GGUFBuilder OK')" && \
+    python3 -c "from ggufuzz.mutators import GGUFMutator; print('GGUFMutator OK')" && \
+    python3 -c "from ggufuzz.coverage import CoverageFuzzer; print('CoverageFuzzer OK')" && \
+    python3 -c "from ggufuzz.weaponizer import Weaponizer; print('Weaponizer OK')" && \
+    python3 -c "from ggufuzz.supply_chain import SupplyChainSimulator; print('SupplyChainSimulator OK')"
+
+# Create working directory for exercises
+RUN mkdir -p /work
+WORKDIR /work
+
+# Default: interactive shell
+CMD ["/bin/bash"]
